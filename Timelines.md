@@ -15,4 +15,4 @@ The timeline does always work and does not look bad on the website. The implemen
     
 Screenshot of the histogram given on the website when looking for "bitcoin mining" This shows really well that this subject became popular only after bitcoin itself became popular.
 
-todo: screenshot
+![timeline picture](http://pindakaas.ga/timeline.png)
