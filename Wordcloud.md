@@ -14,6 +14,7 @@ Some abstracts are very short, up to merely 1 sentence, resulting in a rather em
     
 The wordclouds are pleasing to eye and are created at a reasonable speed (at least for this project). The list of excluded words is an ugly solution to the problem, but it has been thoroughly tested and seems to give good results. 
 
-Clickable links to a live working demo are highly appreciated.
+### Clickable links to a live working demo are highly appreciated.
     
 When searching the wordclouds are very visable. In case the demo is not online, there is an example below.
+![wordcloud picture](http://pindakaas.ga/wordcloud.png)
