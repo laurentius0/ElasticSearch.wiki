@@ -12,4 +12,4 @@ todo.
 
 ### Clickable links to a live working demo are highly appreciated.
     
-![](pindakaas.ga/advanced.png)
+![](http://www.pindakaas.ga/advanced.png)
