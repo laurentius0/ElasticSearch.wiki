@@ -17,4 +17,4 @@ http://pindakaas.ga:5000/searchpage
 Searching on this server is a bit slow due to a low end processor and low ram, but it works. (2gb ram and 2 cores, serving an ElasticSearch database which is over 6GB)
 
 # Wiki pages
-Information about individual aspects of the search engine, such as the wordclouds, timelines and more can be found on the wikipages. These can be accessed trough the wiki tab.
+Information about individual aspects of the search engine, such as the word clouds, time lines and more can be found on the wikipages. These can be accessed trough the wiki tab.
