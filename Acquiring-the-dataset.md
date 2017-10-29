@@ -11,4 +11,4 @@ Notice the start variable near the end of the URL. When changing this number, th
 Using beautiful soup the metadata on the page was extracted. The pdf was downloaded aswell, and was rather troublesome to convert. Eventually apache pdfbox seemed to work the best, and this was used to convert all pdf's to textfiles, which can be easily put into elasticsearch.
 
 ### Code
-Code for acquiring the data can be found in the get_data.ipynb file, and code for putting this data into elasticsearch can be found in bulk_index_files.py
+Code for acquiring the data can be found in the download_data.ipynb file, and code for putting this data into elasticsearch can be found in bulk_index_files.py
