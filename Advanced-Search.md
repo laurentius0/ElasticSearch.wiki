@@ -12,4 +12,4 @@ TODO.
 
 ### Clickable links to a live working demo are highly appreciated.
     
-![advanced](http://pindakaas.ga/advanced.png)
+[http://pindakaas.ga:5000/searchpage](![advanced](http://pindakaas.ga/advanced.png))
