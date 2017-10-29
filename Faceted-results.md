@@ -14,6 +14,6 @@ Due to problems with checkboxes it is only possible to view theses from 1 facult
 The faceted search works well when interesting facets are picked. 
 
 ### Clickable links to a live working demo are highly appreciated.
-    
-todo
+The clickable facets can be seen below every returned document
+![facted search](http://pindakaas.ga/serp.png)
 
