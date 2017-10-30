@@ -13,4 +13,4 @@ Computing all the scores worked well and the search engine always returned resul
 
 ### Clickable links to a live working demo are highly appreciated.
 
-A file with the queries in xml format and verdicts of the judges can be found in the file named "kappa_queries.txt" in this repo.
+A file with the queries in xml format and verdicts of the judges can be found in the file named `kappa_queries.txt` in this repo.
