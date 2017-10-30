@@ -8,7 +8,8 @@ After specifying what should be in the abstract, who should be the author and in
     
 ### An evaluation of the quality of your work in 3-4 sentences.
 The search works well and uses `GET` parameters, which allow easy adjustment for people who know how that works. 
-TODO.
+Users can search with multiple constraints at the same time, and get results, which is the goal of advanced search.
+
 
 ### Clickable links to a live working demo are highly appreciated.
     
